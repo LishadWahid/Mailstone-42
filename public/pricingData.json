@@ -1,0 +1,49 @@
+[
+  {
+    "id": 1,
+    "plan_name": "Basic",
+    "price": "$30",
+    "description": "Perfect for beginners who need access to essential equipment and want to start their fitness journey.",
+    "features": [
+      "Access to all gym equipment (weights, cardio, machines)",
+      "Locker room & shower access",
+      "1 group fitness class per week",
+      "Open gym access during staffed hours"
+    ]
+  },
+  {
+    "id": 2,
+    "plan_name": "Standard",
+    "popular": true,
+    "price": "$50",
+    "description": "Ideal for regular gym-goers who want more variety and group classes.",
+    "features": [
+      "Everything in Basic Plan",
+      "Unlimited group fitness classes (Zumba, HIIT, Yoga, etc.)",
+      "Access to stretching & yoga studio",
+      "1 guest pass per month",
+      "10% discount on gym merchandise",
+      "Monthly workout plan update",
+      "Nutrition tips via email",
+      "Early booking for classes"
+    ]
+  },
+  {
+    "id": 3,
+    "plan_name": "Premium",
+    "price": "$75",
+    "description": "Best for fitness enthusiasts who want personal coaching and recovery options.",
+    "features": [
+      "Everything in Standard Plan",
+      "2 personal training sessions per month",
+      "Access to sauna and steam room",
+      "Monthly fitness assessment & progress tracking",
+      "Free protein shake after every workout (1/day)",
+      "Weekend 24/7 gym access",
+      "Priority support via app",
+      "Exclusive members-only events",
+      "Dedicated locker space",
+      "Personalized nutrition and workout plans"
+    ]
+  }
+]
